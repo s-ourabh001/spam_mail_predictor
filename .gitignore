@@ -1,0 +1,14 @@
+venv/
+.venv/
+bin/
+lib/
+share/
+pyvenv.cfg
+
+__pycache__/
+*.pyc
+
+.DS_Store
+
+.vscode/
+.idea/
