@@ -8,7 +8,7 @@ from sklearn.model_selection import train_test_split
 # -------------------------------
 # Load Dataset
 # -------------------------------
-raw_mail_data = pd.read_csv("/Users/shubhamgusain/spam_mail_predictor/mail_data.csv")
+raw_mail_data = pd.read_csv("/D/spam_mail_predictor/mail_data.csv")
 
 # Replace missing values
 mail_data = raw_mail_data.fillna("")
